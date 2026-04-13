@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIA 1 - Exploring APIs Using Fake Data</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">SIA 1 - System Integration and Architecture</p>
+      <h1>Exploring APIs Using Fake Data</h1>
+      <p class="subtitle">
+        This page displays my personal information first, then fetches additional user records
+        from the JSONPlaceholder API and shows them in a table.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <div>
+          <h2>User Directory</h2>
+          <p>Fields shown: ID, First Name, Last Name, Username, Email, Zipcode</p>
+        </div>
+        <span id="status" class="status">Loading data...</span>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>First Name</th>
+              <th>Last Name</th>
+              <th>Username</th>
+              <th>Email</th>
+              <th>Zipcode</th>
+            </tr>
+          </thead>
+          <tbody id="userTableBody">
+            <tr>
+              <td colspan="6" class="loading-cell">Fetching records...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
